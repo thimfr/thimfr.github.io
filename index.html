@@ -3,7 +3,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Explorando o Sistema Solar - Astronomia Educativa</title>
+
+  <title>Explorando o Sistema Solar | Portal Astronomia Educativa</title>
+  <meta name="description" content="Descubra a origem, os planetas, as missões espaciais e os segredos do Sistema Solar neste portal educativo de astronomia.">
+  <meta name="author" content="Thiago Machado Freitas">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="canonical" href="https://seudominio.com.br/">
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Astronomia Educativa">
+  <meta property="og:title" content="Explorando o Sistema Solar | Portal Astronomia Educativa">
+  <meta property="og:description" content="Conheça a estrutura do Sistema Solar, veja galerias de planetas e missões espaciais e envie suas dúvidas sobre astronomia.">
+  <meta property="og:url" content="https://seudominio.com.br/">
+  <meta property="og:image" content="https://seudominio.com.br/img/solzinho.jpg">
+  <meta property="og:image:alt" content="Representação do Sol e suas proeminências solares">
+
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Explorando o Sistema Solar | Portal Astronomia Educativa">
+  <meta name="twitter:description" content="Conheça a estrutura do Sistema Solar, galerias astronômicas e missões espaciais.">
+  <meta name="twitter:image" content="https://seudominio.com.br/img/solzinho.jpg">
 
   <link rel="stylesheet" href="css/modern-normalize.css">
 
@@ -18,12 +40,12 @@
   <header class="header-principal">
     <div class="header-container">
       <a href="#introducao" class="logo-link">
-        <img src="img/logo.svg" alt="Logotipo do Portal Astronomia Educativa" class="logo-img">
+        <img src="img/logo.svg" alt="Logotipo do Portal Astronomia Educativa" class="logo-img" width="120" height="40">
       </a>
 
-      <nav class="nav-principal">
+      <nav class="nav-principal" aria-label="Navegação principal">
         <input type="checkbox" id="menu-toggle" class="menu-checkbox">
-       <label for="menu-toggle" class="menu-icon">
+        <label for="menu-toggle" class="menu-icon">
           <span class="sr-only">Abrir e fechar menu de navegação</span>
           <span class="linha"></span>
           <span class="linha"></span>
@@ -32,9 +54,9 @@
 
         <ul class="menu-lista">
           <li><a href="#introducao">1. O Sistema Solar</a></li>
-          <li><a href="#galeria">2. Galeria de Planetas</a></li>
-          <li><a href="#exercicios" class="link-inativo">3. Exercícios (Em breve)</a></li>
-          <li><a href="#materiais" class="link-inativo">4. Materiais Extra (Em breve)</a></li>
+          <li><a href="#galeria">2. Planetas</a></li>
+          <li><a href="#formulario">3. Clube de Astronomia</a></li>
+          <li><a href="#galeria-missoes">4. Missões Espaciais</a></li>
         </ul>
       </nav>
     </div>
@@ -69,7 +91,7 @@
         <p>A Terra ocupa a terceira posição em relação ao Sol e possui características únicas conhecidas no universo. Localizada dentro da chamada "zona habitável", a distância do Sol permite que a água permaneça em estado líquido em sua superfície, fator fundamental para o surgimento e manutenção da vida.</p>
 
         <figure class="imagem-destaque">
-          <img src="img/terra.jpg" alt="Fotografia do planeta Terra visto do espaço destacando oceanos e continentes">
+          <img src="img/terra.jpg" alt="Fotografia do planeta Terra visto do espaço destacando oceanos e continentes" width="800" height="450" loading="lazy" decoding="async">
           <figcaption>Figura 2: Vista orbital da Terra, evidenciando sua atmosfera e oceanos superficiais.</figcaption>
         </figure>
 
@@ -105,6 +127,72 @@
           <figcaption><strong>Saturno:</strong> Famoso por seu vasto e brilhante sistema de anéis de gelo.</figcaption>
         </figure>
       </div>
+    </section>
+
+    <section id="formulario" class="sessao-formulario">
+      <header class="sessao-cabecalho">
+        <h2>Participe do Clube de Astronomia</h2>
+        <p class="subtitulo">Inscreva-se para receber alertas de eclipses, chuvas de meteoros e enviar suas dúvidas</p>
+      </header>
+
+      <form class="formulario-grid" action="#" method="post">
+        <label for="nome">Nome completo:</label>
+        <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" autocomplete="name" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" autocomplete="email" required>
+
+        <label for="data-observacao">Data da última observação:</label>
+        <input type="date" id="data-observacao" name="data-observacao" required>
+
+        <label for="idade">Sua idade:</label>
+        <input type="number" id="idade" name="idade" min="8" max="120" placeholder="Ex: 22" required>
+
+        <label for="tema-interesse">Tema de maior interesse:</label>
+        <select id="tema-interesse" name="tema-interesse" required>
+          <option value="" disabled selected>Selecione uma opção</option>
+          <option value="planetas-rochosos">Planetas Rochosos</option>
+          <option value="gigantes-gasosos">Gigantes Gasosos</option>
+          <option value="exploracao-espacial">Exploração e Sondas Espaciais</option>
+          <option value="astrofotografia">Astrofotografia</option>
+        </select>
+
+        <label for="mensagem">Dúvida ou relato astronômico:</label>
+        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte qual fenômeno você gostaria de ver explicado no portal..." required></textarea>
+
+        <div class="formulario-acoes">
+          <button type="submit" class="btn-primario">Enviar Inscrição</button>
+        </div>
+      </form>
+    </section>
+    
+    <section id="galeria-missoes" class="sessao-missoes">
+      <header class="sessao-cabecalho">
+        <h2>Galeria de Missões e Telescópios</h2>
+        <p class="subtitulo">Os instrumentos que revolucionaram nossa compreensão do Sistema Solar e do universo</p>
+      </header>
+
+      <div class="galeria-grid">
+        <figure class="galeria-item">
+          <img src="img/missao-james-webb.jpg" alt="Telescópio Espacial James Webb com seus espelhos hexagonais dourados" width="400" height="267" loading="lazy" decoding="async">
+          <figcaption><strong>James Webb:</strong> Observatório infravermelho capaz de estudar atmosferas de exoplanetas e galáxias primordiais.</figcaption>
+        </figure>
+
+        <figure class="galeria-item">
+          <img src="img/missao-hubble.jpg" alt="Telescópio Espacial Hubble em órbita ao redor da Terra" width="400" height="267" loading="lazy" decoding="async">
+          <figcaption><strong>Telescópio Hubble:</strong> Em operação desde 1990, produziu algumas das imagens mais icônicas do cosmos.</figcaption>
+        </figure>
+
+        <figure class="galeria-item">
+          <img src="img/missao-voyager.jpg" alt="Sonda espacial Voyager com sua grande antena parabólica" width="400" height="267" loading="lazy" decoding="async">
+          <figcaption><strong>Sonda Voyager 1:</strong> O objeto feito por humanos mais distante da Terra, hoje no espaço interestelar.</figcaption>
+        </figure>
+
+        <figure class="galeria-item">
+          <img src="img/missao-iss.jpg" alt="Estação Espacial Internacional orbitando sobre a curvatura da Terra" width="400" height="267" loading="lazy" decoding="async">
+          <figcaption><strong>Estação Espacial (ISS):</strong> Laboratório orbital habitado continuamente por astronautas desde o ano 2000.</figcaption>
+        </figure>
+      </div>
 
       <aside class="referencias-container">
         <h3>Fontes e Referências Consultadas</h3>
@@ -127,7 +215,7 @@
   <footer class="rodape-principal">
     <div class="rodape-conteudo">
       <p>Desenvolvido por: <strong>Thiago Machado Freitas</strong></p>
-      <p>Design de Interfaces | Trabalho 2 – CSS</p>
+      <p>Design de Interfaces | Trabalho 3</p>
       <p><small>&copy; Conteúdo exclusivamente educacional sem fins lucrativos.</small></p>
     </div>
   </footer>
