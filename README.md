@@ -1,2 +1,2 @@
-# trabalho_2_CSS
+# trabalho_CSS
 trabalho
