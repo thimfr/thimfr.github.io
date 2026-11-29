@@ -1,5 +1,4 @@
 :root {
-  /* Paleta de Cores */
   --cor-fundo: #0f172a;
   --cor-fundo-rodape: #090d16;
   --cor-card: #1e293b;
@@ -10,11 +9,9 @@
   --cor-primaria-hover: #0284c7;
   --cor-borda: #334155;
 
-  /* Tipografia */
   --fonte-titulo: 'Montserrat', sans-serif;
   --fonte-corpo: 'Roboto', sans-serif;
 
-  /* Dimensões e Espaçamentos */
   --largura-maxima: 900px;
   --altura-header: 70px;
   --raio-borda: 8px;
@@ -276,7 +273,6 @@ figcaption {
   flex: 1 1 100%;
 }
 
-/* Galeria 2: CSS Grid */
 .galeria-grid {
   display: grid;
   grid-template-columns: 1fr;
